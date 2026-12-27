@@ -1,6 +1,6 @@
 # Calculadora Binário / Decimal (versão estendida)
 
-Projeto escrito em **linguagem C** (exercício da disciplina AP2-PC).
+Projeto escrito em **linguagem C**.
 
 ## O que o programa faz
 Versão estendida da calculadora binário/decimal: além das conversões binário → decimal
